@@ -1,0 +1,39 @@
+{
+  "name": "schemacore",
+  "version": "1.0.0",
+  "description": "SchemaCore is a local-first MCP server that introspects databases, extracts schema metadata, and provides fast, structured access to tables, indexes, and schema information through cached file-based snapshots.",
+  "homepage": "https://github.com/Chandore998/SchemaCore#readme",
+  "bugs": {
+    "url": "https://github.com/Chandore998/SchemaCore/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Chandore998/SchemaCore.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "dist/server/mcp-server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server/mcp-server.js",
+    "run": "node src/server/mcp-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "database",
+    "schema",
+    "introspection",
+    "postgres"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "pg": "^8.18.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.16.0"
+  }
+}
